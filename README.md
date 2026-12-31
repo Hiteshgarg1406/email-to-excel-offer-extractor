@@ -45,6 +45,6 @@ Add OCR for scanned PDFs
 Move from desktop Outlook to the Microsoft Graph API
 Contact
 
-Hitesh Garg | [LinkedIn](https://www.linkedin.com/in/hitesh-garg-analytics
+Hitesh Garg | [LinkedIn](https://www.linkedin.com/in/hitesh-garg-analytics)
 
 )
