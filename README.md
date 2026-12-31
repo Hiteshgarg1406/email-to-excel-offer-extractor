@@ -8,7 +8,7 @@ I designed and tested it during my 45-day business development internship (June 
 
 ## The problem
 
-Vendor quotations arrived by email, often as PDF attachments. The details had to be found and copied by hand. In a review meeting, the leadership asked for a way to do this automatically, and I volunteered to build it.
+Vendor quotations arrived by email, often as PDF attachments. The details had to be found and done by hand. In a review meeting, the leadership asked for a way to do this automatically, and I volunteered to build it.
 
 ## How it works
 
